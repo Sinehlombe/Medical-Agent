@@ -1,0 +1,9 @@
+[2026-01-11T15:54:30.539455] Exception while persisting state:
+[2026-01-11T15:54:30.571039] Traceback (most recent call last):
+  File "C:\Users\user\medical-diagnosis-agent\backend\persist_state_subprocess.py", line 30, in main
+    from backend import db
+ModuleNotFoundError: No module named 'backend'
+
+[2026-01-11T15:56:00.566228] Persisted state from C:\Users\user\medical-diagnosis-agent\backend\reset_state_k2_1ec43.json to C:\Users\user\medical-diagnosis-agent\backend\diagnosis.db
+[2026-01-11T16:01:17.375545] Persisted state from C:\Users\user\medical-diagnosis-agent\backend\reset_state_duepufcj.json to C:\Users\user\medical-diagnosis-agent\backend\diagnosis.db
+[2026-01-11T16:01:17.375545] Removed temporary state file C:\Users\user\medical-diagnosis-agent\backend\reset_state_duepufcj.json

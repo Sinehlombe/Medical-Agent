@@ -1,0 +1,52 @@
+﻿{
+  "health": {
+    "status": "ok",
+    "time": "2026-01-11T13:13:13.812055Z"
+  },
+  "available": {
+    "categories": [
+      "respiratory",
+      "cardiovascular",
+      "neurological",
+      "gastrointestinal",
+      "musculoskeletal",
+      "dermatological",
+      "endocrine",
+      "psychiatric",
+      "ear_nose_throat",
+      "genitourinary"
+    ],
+    "severity_levels": [
+      "mild",
+      "moderate",
+      "severe"
+    ],
+    "temporal_patterns": [
+      "acute",
+      "subacute",
+      "chronic"
+    ],
+    "risk_factors": [
+      "smoking",
+      "diabetes",
+      "hypertension",
+      "obesity",
+      "family_history"
+    ]
+  },
+  "submit_sim": {
+    "response": "Added respiratory. Considering possible conditions based on moderate severity.",
+    "confidence": 0.8999999999999999,
+    "differential": [
+      "Bronchitis",
+      "Pneumonia",
+      "COVID-19"
+    ],
+    "character_count": 78
+  },
+  "correct_sim": {
+    "response": "Last symptom corrected. Confidence increased.",
+    "confidence": 0.9999999999999999,
+    "remaining_symptoms": 0
+  }
+}

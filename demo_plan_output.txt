@@ -1,0 +1,32 @@
+﻿{
+  "submit_response": {
+    "response": "Added respiratory. Considering possible conditions based on moderate severity.",
+    "confidence": 0.8999999999999999,
+    "differential": [
+      "Bronchitis",
+      "Pneumonia",
+      "COVID-19"
+    ],
+    "character_count": 78
+  },
+  "state": {
+    "symptoms": [
+      {
+        "symptom": "respiratory",
+        "severity": "moderate",
+        "duration": "acute",
+        "risk_factors": [
+          "smoking"
+        ],
+        "age_group": "young_adult"
+      }
+    ],
+    "confidence": 0.8999999999999999,
+    "differential": [
+      "Bronchitis",
+      "Pneumonia",
+      "COVID-19"
+    ]
+  },
+  "care_plan": "Symptom(s): respiratory (moderate, acute)\nStarted: 2026-01-11 15:14:46\nSeverity/Duration: see above\nRisk factors: smoking\n\nAssistant suggestions: Bronchitis, Pneumonia, COVID-19 (confidence: 90%)\n\nImmediate actions taken: Added respiratory. Considering possible conditions based on moderate severity.\n\nRed flags to watch for: severe chest pain, sudden severe shortness of breath, fainting, sudden weakness or speech trouble, severe allergic reaction, uncontrolled bleeding. If present, seek emergency care immediately.\n\nNext step: Consider urgent clinical assessment"
+}

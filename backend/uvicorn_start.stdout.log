@@ -1,0 +1,2 @@
+INFO:     127.0.0.1:55132 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55132 - "GET /debug/submit?symptom=respiratory&severity=moderate&duration=acute&age_group=adult HTTP/1.1" 200 OK
